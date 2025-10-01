@@ -1,16 +1,33 @@
-# flutter_application_1
+# Namer App: Generador de Nombres Aleatorios 🚀
 
-A new Flutter project.
+Este proyecto es una aplicación Flutter desarrollada como parte de un codelab introductorio. Su propósito es generar pares de palabras aleatorias y permitir la gestión de favoritos, implementando una arquitectura básica de navegación y estado.
 
-## Getting Started
+## Características
 
-This project is a starting point for a Flutter application.
+-   **Generación de Palabras:** Genera pares de palabras aleatorias utilizando la librería `english_words`.
+-   **Gestión de Estado Centralizada:** Utiliza el paquete `provider` para manejar el estado de la aplicación, incluyendo el par de palabras actual (`current`) y la lista de favoritos (`favorites`).
+-   **Favoritos Funcionales:** Permite a los usuarios marcar y desmarcar pares de palabras.
+-   **Navegación:** Implementa un `NavigationRail` para la navegación entre dos vistas:
+    1.  **Home:** Generador de palabras.
+    2.  **Favorites:** Muestra los pares de palabras guardados por el usuario.
+-   **Diseño Moderno:** Implementación de la temática **Material 3** y uso de *widgets* como `BigCard` para un diseño limpio y adaptable.
 
-A few resources to get you started if this is your first Flutter project:
+## Estructura del Proyecto
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+El código fuente principal se encuentra en `lib/main.dart` y se divide en:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+-   `MyAppState`: Lógica de negocio (estado).
+-   `MyHomePage`: Contenedor principal con la lógica de navegación (`NavigationRail`).
+-   `GeneratorPage`: Interfaz para generar palabras.
+-   `FavoritesPage`: Interfaz para listar los favoritos.
+
+## Requisitos y Ejecución
+
+Para ejecutar esta aplicación, necesitas tener instalado:
+
+-   **Flutter SDK**
+-   **Dart SDK**
+
+1.  Abre la terminal en la carpeta principal del proyecto.
+2.  Ejecuta `flutter pub get` para obtener las dependencias (`provider` y `english_words`).
+3.  Ejecuta `flutter run` para iniciar la aplicación en un emulador o dispositivo físico.
